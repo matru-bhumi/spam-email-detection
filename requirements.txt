@@ -1,0 +1,6 @@
+A file listing required Python libraries.
+
+
+pandas
+numpy
+scikit-learn
